@@ -18,7 +18,7 @@ crossref:
 
 ## 연속 시간 모형에서의 no-arbitrage principle
 
-이항 나무 금융 모형에서 **위험 중립형 확률 측도의 존재는 차익 거래의 기회가 없다는 것과 동치**임을 살펴보았다.
+이항 나무 금융 모형에서 **[위험 중립형 확률 측도](../../concepts/glossary.qmd#risk-neutral-measure)의 존재는 [차익 거래의 기회가 없다는 것](../../concepts/glossary.qmd#no-arbitrage)과 동치**임을 살펴보았다.
 
 복습하자면, 위험 중립형 확률 측도란 금융 모형 내의 모든 자산의 기대 수익률이 무위험 이자율과 동일하도록 만들어주는 확률 측도이다.
 
@@ -73,7 +73,7 @@ $$
 V_t=e^{-r(T-t)}\mathbb{E}_t^{\mathbb{Q}}[V_T]
 $$
 
-혹은 가치를 측정하고 비교하기 위해 사용되는 기준 단위인 numeraire 관점에서, 단기금융시장계좌(MMA) $M_t$를 기준 단위로 하였을 때,
+혹은 가치를 측정하고 비교하기 위해 사용되는 기준 단위인 [numeraire](../../concepts/glossary.qmd#numeraire) 관점에서, [단기금융시장계좌](../../concepts/glossary.qmd#money-market-account)(MMA) $M_t$를 기준 단위로 하였을 때,
 
 $$
 \frac{V_t}{M_t}
